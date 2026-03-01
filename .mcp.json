@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "hemoglo": {
+      "type": "stdio",
+      "command": "/home/vladonis/Documents/hemoglo-bin/target/release/hemoglo-mcp",
+      "args": [],
+      "env": {
+        "DATABASE_URL": "postgres://hemoglo:hemoglo@localhost:5432/hemoglo"
+      }
+    }
+  }
+}
